@@ -32,7 +32,7 @@ Here are some ideas to get you started:
 <br />
 
 ### GitHub Activity Graph
-<a href="https://github.com/gbvsilva/gbvsilva"><img alt="Senior Dev's activity graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gbvsilva&theme=dracula)" /></a>
+<a href="https://github.com/gbvsilva/gbvsilva"><img alt="Senior Dev's activity graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gbvsilva&theme=github)" /></a>
 <br />
 
 <p align="right">
