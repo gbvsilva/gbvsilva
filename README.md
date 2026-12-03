@@ -45,3 +45,6 @@ Here are some ideas to get you started:
 </p>
 
 P.S.: work at Gentil Negócios profile [@gngraco](https://github.com/gngraco).
+
+
+<a href="https://www.toptal.com/developers/resume/graco-babeuf-vieira-silva#YQ63xK">Hire me on Toptal</a>
